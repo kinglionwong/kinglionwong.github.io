@@ -143,6 +143,7 @@ h1.person-name span{font-size:1em;line-height:inherit;letter-spacing:0;vertical-
   #home h1.person-name{font-size:min(3.55rem,8vw)}
 }
 @supports(font-size:1cqi){
+  #home .affil{font-size:min(clamp(1.18rem,1.54vw,1.47rem),3.65cqi);white-space:nowrap}
   #home h1.person-name{font-size:min(3.55rem,9.2cqi)}
 }
 
