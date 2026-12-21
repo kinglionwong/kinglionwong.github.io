@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 60 52">
+  <title>Shanghai · Lujiazui skyline</title>
+  <g fill="#153959">
+    <!-- Oriental Pearl Tower -->
+    <path d="M13.1 1.5h1.4l.8 12V27l6 14H18L13.8 30 9.6 41H6.3l6-14V13.5Z"/>
+    <circle cx="13.8" cy="12.7" r="4"/>
+    <circle cx="13.8" cy="26.8" r="6.3"/>
+    <path d="M8.2 26.8h11.2M10.4 12.7h6.8" stroke="white" stroke-width="1.4"/>
+    <!-- Jin Mao Tower -->
+    <path d="M22 42V29h1.4v-5h1.5v-4h1.4v-4h1.4v4h1.4v4h1.5v5H32v13Z"/>
+    <!-- Shanghai Tower -->
+    <path d="M34 42C37 29 34 14 39 4l6-2C41 17 45 24 45 42Z"/>
+    <path d="M37 42Q43 27 41 12Q46 28 39 42" fill="#fff"/>
+    <!-- Shanghai World Financial Center -->
+    <path fill-rule="evenodd" d="M47 42l1-30h8l1 30ZM49.6 14l1.2 5h2.4l1.2-5Z"/>
+    <path d="M2 41V29h4v12Z"/>
+  </g>
+  <path fill="#fff" d="M0 38q13-3 28 0t32-1v10H0Z"/>
+  <path fill="#153959" d="M0 42Q12 37 30 41T60 39Q50 47 29 44T0 42Z"/>
+  <path fill="#42789b" d="M6 47q8-3 22-.7T54 46q-10 5.8-27 2.5T6 47Z"/>
+</svg>
