@@ -149,3 +149,8 @@ h1.person-name span{font-size:1em;line-height:inherit;letter-spacing:0;vertical-
 
 /* Homepage Chinese name font; keep the English name in Source Serif. */
 #home h1.person-name span[lang="zh-CN"]{font-family:"Microsoft YaHei","微软雅黑","PingFang SC","Noto Sans CJK SC","Heiti SC",sans-serif}
+#home .hero .intro{padding:36px 0 32px}
+#home .journey{width:100%;height:auto;stroke:none;flex:none;display:block;margin:12px 0 0;mask-image:linear-gradient(90deg,transparent,#000 3%,#000 91%,transparent)}
+#home .hero .actions{margin-top:6px}
+@media(prefers-reduced-motion:reduce){#plane{display:none}}
+@media(max-width:780px){.journey text{font-size:19px}}
