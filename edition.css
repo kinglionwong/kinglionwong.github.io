@@ -56,3 +56,14 @@ h3{font-size:17px}article{grid-template-columns:40px 1fr}
 #home .actions a{min-height:44px;padding:0 11px;gap:6px;font-size:13px}
 }
 @media(max-width:355px){#home .actions a span{display:none}}
+
+/* Compact section navigation */
+@media(min-width:781px){
+  #nav{gap:clamp(5px,.65vw,10px);font-size:13px;font-weight:500}
+  #nav a{height:32px;padding:0 clamp(8px,1vw,15px);border:1px solid #dcd8d2;border-radius:6px;background:#fff;color:#46413b;justify-content:center;transition:background-color .16s,border-color .16s,color .16s}
+  #nav a::after{display:none}
+  #nav a:hover{background:#f6f4f0;border-color:#999288;color:#24201d}
+  #nav a[aria-current]{background:#f8ede9;color:#86392f;border-color:#d9afa5}
+  #nav a:focus-visible{outline:2px solid var(--red);outline-offset:3px}
+  #nav a:active{background:#efe7e0}
+}
