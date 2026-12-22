@@ -59,7 +59,18 @@
 <use href="#pin" x="55" y="106"/><use href="#pin" x="154" y="64"/><use href="#pin" x="277" y="82"/><use href="#pin" x="513" y="68"/>
 <g fill="#153854" font-family="dmsans,Arial,sans-serif" font-size="16" font-weight="600" text-anchor="middle" stroke="#fafcf9" stroke-width="4" paint-order="stroke">
 <text x="55" y="133">Mt. Jiuhua</text><text x="154" y="97">Chaohu</text><text x="277" y="133">Shanghai</text><text x="513" y="123">Kyoto</text></g>
-<g id="plane" fill="white" stroke="#173f60" stroke-width="1.6"><path d="M14 0Q12 -3 4 -3L-4 -13H-8L-4 -3H-10L-14 -7H-16L-14 0 -16 7H-14L-10 3H-4L-8 13H-4L4 3Q12 3 14 0Z"/><animateMotion dur="12s" repeatCount="indefinite" rotate="auto" calcMode="linear" keyTimes="0;.06;.19;.24;.37;.43;.64;.70;.93;1" keyPoints="0;0;.15467;.15467;.32415;.32415;.65835;.65835;1;1" path="M55 106Q82 45 154 64Q198 106 277 82Q382 -15 513 68Q399 178 277 82"/></g>
+<g id="bus" stroke="#173f60" stroke-width="1.6">
+  <path fill="#ffbd50" d="M-16 5V-7Q-16-11-12-11H9Q13-11 14-7L17 1V6Q17 8 14 8H-13Q-16 8-16 5Z"/>
+  <path fill="#e2f6ff" d="M-13-8H4V0H-13Z M7-8H11L14 0H7Z"/>
+  <path d="M-5-8V0M-15 4H10" stroke-width="1.4"/>
+  <path d="M14 4H16" stroke="white" stroke-width="2.3"/>
+  <g fill="#173f60" stroke="white" stroke-width="1.2"><circle cx="-9" cy="8" r="3.8"/><circle cx="10" cy="8" r="3.8"/></g>
+  <animateMotion dur="12s" repeatCount="indefinite" calcMode="linear" keyTimes="0;.06;.19;.24;.37;1" keyPoints="0;0;.47714;.47714;1;1" path="M55 106Q82 45 154 64Q198 106 277 82"/>
+  <animate attributeName="opacity" dur="12s" repeatCount="indefinite" calcMode="discrete" keyTimes="0;.40;1" values="1;0;0"/>
+</g>
+<g id="plane" fill="white" stroke="#173f60" stroke-width="1.6" opacity="0">
+  <animate attributeName="opacity" dur="12s" repeatCount="indefinite" calcMode="discrete" keyTimes="0;.40;1" values="0;1;1"/>
+  <path d="M14 0Q12 -3 4 -3L-4 -13H-8L-4 -3H-10L-14 -7H-16L-14 0 -16 7H-14L-10 3H-4L-8 13H-4L4 3Q12 3 14 0Z"/><animateMotion dur="12s" repeatCount="indefinite" rotate="auto" calcMode="linear" keyTimes="0;.06;.19;.24;.37;.43;.64;.70;.93;1" keyPoints="0;0;.15467;.15467;.32415;.32415;.65835;.65835;1;1" path="M55 106Q82 45 154 64Q198 106 277 82Q382 -15 513 68Q399 178 277 82"/></g>
 </svg>
 <div class="actions"><a class="btn primary" href="#research"><span data-icon="book"></span>View research</a><a class="btn" href="#profile"><span data-icon="person"></span>Academic profile</a></div>
 </div></div>
