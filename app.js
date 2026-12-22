@@ -1,5 +1,9 @@
 const $=id=>document.getElementById(id);
 const paths={
+ house:'<path d="M2 11 12 2l10 9M5 9v12h5v-7h4v7h5V9"/>',
+ paper:'<path d="M5 2h9l5 5v15H5ZM14 2v6h5M8 12h8M8 16h6"/>',
+ award:'<circle cx="12" cy="9" r="6.5"/><path d="M8 14 6 22l6-3 6 3-2-8M9 9l2 2 4-4"/>',
+ chain:'<path d="M10 13a5 5 0 0 0 7 .5l3-3a5 5 0 0 0-7-7l-2 2M14 11a5 5 0 0 0-7-.5l-3 3a5 5 0 0 0 7 7l2-2"/>',
  mail:'<rect x="2" y="4" width="20" height="16" rx="2"/><path d="m3 6 9 7 9-7"/>',
  book:'<path d="M12 6Q7 3 2 5v15q5-2 10 1 5-3 10-1V5q-5-2-10 1v15"/>',
  person:'<circle cx="12" cy="7" r="4"/><path d="M4 21v-2a8 7 0 0 1 16 0v2"/>',

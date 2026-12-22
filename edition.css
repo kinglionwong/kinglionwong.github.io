@@ -6,16 +6,13 @@ h1,h2,h3,.brand,h1.person-name span{color:var(--navy)}
 .brand img{width:39px;height:auto;filter:grayscale(1)}
 nav{font-size:14px;font-weight:400}
 nav .contact{border:0;padding:0}
-nav .contact span,#interest svg,#home .actions span{display:none}
+#interest svg{display:none}
 .hero{background:#fff}
-#home .hero .intro{padding:25px 0 22px;min-height:0}
+#home .hero .intro{padding:30px 0 23px;min-height:0}
 #home h1.person-name{font-size:min(48px,7.85cqi);letter-spacing:-.045em;margin:10px 0}
 #home .affil{font:400 min(clamp(16px,1.31vw,20px),3.6cqi)/1.45 var(--serif);color:#504d47}
-#home .journey{width:92%;margin-top:12px}
-#home .actions{gap:26px;margin-top:4px}
-#home .actions a{color:var(--link);background:none;border:0;padding:0;font:400 15px var(--serif);min-height:36px;gap:7px}
-#home .actions a:after{content:"→"}
-#home .actions a:hover,#interest a:hover{color:var(--red);text-decoration:underline;text-underline-offset:4px}
+#home .journey{width:98%;margin-top:20px}
+#interest a:hover{color:var(--red);text-decoration:underline;text-underline-offset:4px}
 .highlights{padding:34px 0 54px}
 h2{font-size:clamp(22px,1.84vw,27px);letter-spacing:-.025em}
 .sectionhead,aside>h2,.service h2,.duo h2{padding-bottom:11px;border-color:#bebbb4}
@@ -32,9 +29,8 @@ footer{background:#faf9f7}
 @media(max-width:780px){
 .bar{height:58px}nav{font-size:16px}
 #home .hero .intro{padding:22px 0 0}
-#home .journey{width:100%}
+#home .journey{width:100%;margin-top:14px}
 #home h1.person-name{font-size:min(43px,8.6cqi)}
-#home .actions{gap:18px}
 .landscape{margin-top:4px}
 h3{font-size:17px}article{grid-template-columns:40px 1fr}
 }
@@ -42,28 +38,21 @@ h3{font-size:17px}article{grid-template-columns:40px 1fr}
 .landscape{width:auto;max-width:65%;height:100%;max-height:100%;mask-image:linear-gradient(90deg,transparent,#000 22%),linear-gradient(transparent,#000 8%);mask-composite:intersect}
 }
 
-/* Compact homepage buttons */
-#home .actions{gap:12px;margin-top:8px}
-#home .actions a{font:500 14px/1.2 var(--sans);min-height:40px;padding:0 17px;border:1px solid #aaa59e;border-radius:4px;background:white;color:#373532;gap:9px}
-#home .actions a:after{content:none}
-#home .actions a span{display:flex}
-#home .actions a.primary{color:white;background:#393632;border-color:#393632}
-#home .actions a:hover{color:var(--red);background:#faf7f4;border-color:var(--red);text-decoration:none}
-#home .actions a.primary:hover{background:#803b33;color:white}
-#home .actions a:focus-visible{outline:2px solid var(--red);outline-offset:3px}
-@media(max-width:480px){
-#home .actions{gap:9px}
-#home .actions a{min-height:44px;padding:0 11px;gap:6px;font-size:13px}
+#nav{gap:clamp(5px,.6vw,10px);font-size:13px;font-weight:500}
+#nav a{height:33px;padding:0 clamp(9px,.9vw,14px);gap:7px;border:0;border-radius:5px;background:#393632;color:#fff;justify-content:center;transition:background-color .16s}
+#nav span{display:flex}
+#nav svg{width:15px;height:15px;stroke-width:1.7}
+#nav a:after{display:none}
+#nav a:hover{background:#605952}
+#nav a[aria-current],#nav a:active{background:#803b33}
+#nav a:focus-visible{outline:2px solid var(--red);outline-offset:3px}
+@media(min-width:781px) and (max-width:900px){
+ #nav a{gap:4px;padding:0 6px}
+ #nav svg{width:14px;height:14px}
+ .brand{font-size:20px;gap:6px}
+ .brand img{width:32px}
 }
-@media(max-width:355px){#home .actions a span{display:none}}
-
-/* Compact section navigation */
-@media(min-width:781px){
-  #nav{gap:clamp(5px,.65vw,10px);font-size:13px;font-weight:500}
-  #nav a{height:32px;padding:0 clamp(8px,1vw,15px);border:1px solid #dcd8d2;border-radius:6px;background:#fff;color:#46413b;justify-content:center;transition:background-color .16s,border-color .16s,color .16s}
-  #nav a::after{display:none}
-  #nav a:hover{background:#f6f4f0;border-color:#999288;color:#24201d}
-  #nav a[aria-current]{background:#f8ede9;color:#86392f;border-color:#d9afa5}
-  #nav a:focus-visible{outline:2px solid var(--red);outline-offset:3px}
-  #nav a:active{background:#efe7e0}
+@media(max-width:780px){
+ #nav.open{display:grid;grid-template-columns:repeat(2,1fr);gap:8px}
+ #nav a{height:44px;font-size:14px;justify-content:start;padding-left:15%}
 }
